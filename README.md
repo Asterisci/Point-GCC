@@ -7,19 +7,18 @@
 > [**Point-GCC: Universal Self-supervised 3D Scene Pre-training via Geometry-Color Contrast**](https://arxiv.org/abs/2305.19623) <br>
 > [Guofan Fan](https://github.com/Asterisci), [Zekun Qi](https://scholar.google.com/citations?user=ap8yc3oAAAAJ), [Wenkai Shi](https://github.com/yibai-shi) and [Kaisheng Ma](http://group.iiis.tsinghua.edu.cn/~maks/leader.html) <br>
 
-This repository contains the implementation of the paper **Point-GCC: Universal Self-supervised 3D Scene Pre-training via Geometry-Color Contrast**.
+**[Code](./code/)** · [Installation](./code/README.md#installation) · [Pre-training](./code/README.md#pre-train) · [Fine-tuning](./code/README.md#fine-tuning) · [Project page](https://asterisci.github.io/Point-GCC/)
 
-[arXiv](https://arxiv.org/abs/2305.19623)
+We added the [Point-GCC implementation](https://github.com/Asterisci/Point-GCC/commit/70f94d783c76bceacdfec41359f40697debaac9e) to `main` on October 29, 2023. This pre-release corresponds to the [arXiv preprint](https://arxiv.org/abs/2305.19623) and may differ from the final paper.
 
 ## Point-GCC
 ![paper](./fig/overview.png)
 
-For those interested, we update a **pre-release** [code](./code/README.md) of the preprint paper. Be careful to use it because lacks code cleanup and may be modified in final version.
-
 ## News
-- 🎉 July, 2024: Point-GCC is accepted by ACMMM 2024, we will release offical version as soon, please check in [homepage](https://asterisci.github.io/Point-GCC/).
-- 🔥 Oct, 2023: For those interested, we update a **pre-release** [code](./code/README.md) of the preprint paper.
-- 💥 Jun, 2023: Check out our previous work [**Language-Assisted 3D**](https://arxiv.org/abs/2305.19623), [**ACT**](https://arxiv.org/abs/2212.08320), and [**ReCon**](https://arxiv.org/abs/2302.02318), which have been accepted by AAAI, ICLR, and ICML 2023 respectively.
+
+- 🎉 July 2024 — Point-GCC was accepted at ACM Multimedia 2024.
+- 🔥 October 2023 — We shared the [pre-release code](./code/README.md) for the preprint.
+- 💥 June 2023 — Check out our previous work [**Language-Assisted 3D**](https://arxiv.org/abs/2211.14091), [**ACT**](https://arxiv.org/abs/2212.08320), and [**ReCon**](https://arxiv.org/abs/2302.02318), which have been accepted by AAAI, ICLR, and ICML 2023 respectively.
 
 ## Cite
 
